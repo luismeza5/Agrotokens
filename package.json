@@ -1,0 +1,16 @@
+﻿{
+  "name": "agrotokens",
+  "version": "1.0.0",
+  "description": "AgroTokens CR - POC",
+  "scripts": {
+    "test": "hardhat test"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^2.0.0",
+    "hardhat": "^2.22.0",
+    "chai": "^4.3.10"
+  },
+  "dependencies": {
+    "@openzeppelin/contracts": "^5.0.0"
+  }
+}
